@@ -1,0 +1,23 @@
+{
+  "baseWeightsSha256": "d1e847899b5b502ff4b4e66022cc3c2c919050e671e9414b02c7e980db541103",
+  "weightsSha256": "2320f6194adf3d0dd1db3144908d148c03d4622ba2bb3b7e23af89b9549c1a6b",
+  "pairedOutcomesSha256": "8bb23b2828c8bcf46e49a1bbe372717fc0baab0461251836e4daa8eb632097f2",
+  "teacherWindows": 1524,
+  "pairedWindows": 10,
+  "before": {
+    "teacherRehearsal": 1463,
+    "pairedPreference": 1
+  },
+  "after": {
+    "teacherRehearsal": 1483,
+    "pairedPreference": 10
+  },
+  "epochs": 12,
+  "updates": 216,
+  "seconds": 1.1099918750001052,
+  "os": "Linux",
+  "machine": "x86_64",
+  "numpy": "2.3.5",
+  "cpus": 5,
+  "scope": "Training and rehearsal counters from this fit. Game acceptance uses separate local execution."
+}

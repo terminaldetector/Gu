@@ -1,0 +1,16 @@
+{
+  "roms": [
+    {
+      "title": "Contra Hard Corps",
+      "localFile": "hardcorps.md",
+      "bytes": 2097152,
+      "sha256": "f8feee8e3f2768bec97419c3b278a87827e248fa4d5ae35a1af46a14366c6856"
+    },
+    {
+      "title": "Mega Turrican (USA)",
+      "localFile": "mega-turrican.md",
+      "bytes": 1048576,
+      "sha256": "e43ad7d23af4da9d51792fe943dee9c7893d1f3aca230e11830ff27dcc875de0"
+    }
+  ]
+}
